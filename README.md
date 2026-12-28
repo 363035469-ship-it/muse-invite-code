@@ -1,2 +1,17 @@
-# muse-invite-code
-Muse 邀请码分享 | Muse invite code WJCFFW
+# Muse 邀请码分享
+
+快来看看你的个人 AI 智能体 Muse。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。
+
+## 邀请码
+
+**WJCFFW**
+
+加入链接：https://muse.ai/join
+
+## 兑现方法
+
+1. 通过上面的链接加入 Muse
+2. 在加入后的 48 小时内，打开 Muse 的“设置”
+3. 找到兑现/兑换推荐码的入口，输入邀请码 WJCFFW
+
+名额有限，先到先得。
